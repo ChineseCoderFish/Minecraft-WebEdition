@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <title>Minecraft</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            font-size: 10px;
+        }
+        html::before {
+            content: "";
+            width: 100%;
+            height: 100%;
+            position: fixed;
+            z-index: -1;
+            background: linear-gradient(120deg, #e0c3fc 0%, #8ec5fc 100%) no-repeat;
+
+        }
+        .box {
+            display: flex;
+            overflow: hidden;
+            width: 90rem;
+            height: 55rem;
+            background-color: rgba( 255, 255, 255, 0.3 );
+            border-radius: 2rem;
+            margin: 10% auto;
+            box-shadow: 0 0 1rem 0 rgb( 0 0 0/10%);
+        }
+        .box .character {
+            position: relative;
+            width: 35%;
+            height: 100%;
+            background-color: skyblue;
+        }
+        .box .character::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: url("/resources/assets/index/character.png");
+            background-size: cover;
+            opacity: 0.6;
+        }
+        .box .right {
+            display: flex;
+            width: 65%;
+            flex-direction: column;
+            align-items: center;
+        }
+        #mainpage-title {
+            color: mediumpurple;
+            font-size: 6rem;
+            margin-top: 10%;
+        }
+        .box .right form .play-button {
+            position: relative;
+            top: 30%;
+            left: 67%;
+            transform: translate(-75%, -50%);
+            outline: none;
+            width: 80%;
+            height: 5rem;
+            font-size: 1.5rem;
+            margin: 1rem;
+            padding: 1rem 0 0 1.6rem;
+            border-radius: 1rem;
+            border-color: #9370DBA0;
+            color: #000000AA;
+            font-weight: bolder;
+            font-style: unset;
+            background: linear-gradient(120deg, #e0c3fc2A 0%, #8ec5fc2A 100%);
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <div class="character"></div>
+    <div class="right">
+        <h4 id="mainpage-title">M i n e c r a f t</h4>
+
+        <form action="">
+            <script>
+                function jump_single() {
+                    window.location.href='src/CreateWorldPage.html';
+                }
+            </script>
+            <button id="single-play" class="play-button" onclick="jump_single()">单人游戏</button>
+            <button id="online-play" class="play-button" onclick="jump()">多人游戏</button>
+            <button id="mods" class="play-button" onclick="jump()">模组</button>
+            <button id="settings" class="play-button" onclick="jump()">设置</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>
