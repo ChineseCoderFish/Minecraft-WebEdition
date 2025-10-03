@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <title>Minecraft</title>
+    <style>
+        html, body
+        body {
+            background-image: linear-gradient(120deg, #e0c3fc 0%, #8ec5fc 100%) ;
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            position: absolute;
+            top: 10%;
+            left: 5%;
+            right: 5%;
+            bottom: 10%;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 2rem;
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        #icon {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 20%;
+            left: 20%;
+            transform: translate(-50%, -50%);
+        }
+        #mainpage-title {
+            color: #000000FF;
+            font-size: 400%;
+            text-align: center;
+            position: absolute;
+            top: 15%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        #play-button {
+            background-color: #00000000;
+            text-align: center;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 250px;
+            height: 50px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <img src="/resources/assets/index/icon_32x32.png" id="icon" alt="">
+    <h1 id="mainpage-title">M i n e c r a f t</h1>
+    <div style="text-align: center">
+        <script>
+            function jump() {
+                window.location.href='CreateWorldPage.html';
+            }
+        </script>
+        <button type="button" id="play-button" onclick="jump()">Play</button>
+    </div>
+</div>
+<script>
+    const button = document.querySelector('button');
+</script>
+</body>
+</html>
